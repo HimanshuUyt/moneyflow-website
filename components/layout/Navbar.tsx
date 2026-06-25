@@ -81,11 +81,11 @@ export default function Navbar() {
             <ThemeToggle />
 
             <Link
-              href="/admin"
-              className="flex items-center gap-2 rounded-xl border px-4 py-2 text-sm font-semibold transition hover:bg-gray-100 dark:border-slate-700 dark:hover:bg-slate-800"
+              href="/apk/moneyflowadmin.apk"
+              className="flex items-center gap-2 rounded-xl border px-4 py-2 text-sm font-semibold"
             >
               <ShieldCheck size={18} />
-              Admin
+              Admin APK
             </Link>
 
             <Link
