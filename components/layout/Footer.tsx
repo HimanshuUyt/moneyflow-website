@@ -67,7 +67,7 @@ export default function Footer() {
             </p>
 
             <Link
-              href="/download"
+              href="/apk/moneyflow.apk"
               className="mt-8 inline-flex items-center gap-2 rounded-xl bg-blue-600 px-5 py-3 font-semibold transition hover:bg-blue-700"
             >
               <Download size={18} />

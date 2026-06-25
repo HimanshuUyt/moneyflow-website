@@ -161,7 +161,7 @@ export default function DownloadSection() {
 
             <div className="mt-10 flex flex-wrap gap-4">
               <a
-                href="/downloads/MoneyFlowAdmin.apk"
+                href="/apk/moneyflowadmin.apk"
                 download
                 className="inline-flex items-center gap-3 rounded-xl bg-cyan-500 px-6 py-4 font-semibold text-white transition hover:bg-cyan-600"
               >
@@ -217,7 +217,7 @@ export default function DownloadSection() {
               </a>
 
               <a
-                href="/downloads/MoneyFlowAdmin.apk"
+                href="/apk/moneyflowadmin.apk"
                 download
                 className="inline-flex items-center gap-3 rounded-xl border border-cyan-500 px-8 py-4 font-semibold text-cyan-400 transition hover:bg-cyan-500 hover:text-white"
               >
